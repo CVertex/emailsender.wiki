@@ -1,5 +1,3 @@
-# Set Up Instructions
-
 The unit tests only run if you add SetUp.xml into the EmailSender.Tests folder.
 
 SetUp.xml contains various configuration settings for running the tests and looks like
